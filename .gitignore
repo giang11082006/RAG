@@ -1,0 +1,22 @@
+.venv/
+__pycache__/
+.env
+.env.*
+!.env.example
+faiss_index/
+*.pyc
+
+# Local source documents and generated evaluation data
+data/*.pdf
+evaluation/chunks.json
+evaluation/eval_dataset.json
+
+# Common local and build artifacts
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+dist/
+build/
+*.log
+.DS_Store
+Thumbs.db
