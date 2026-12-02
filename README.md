@@ -20,6 +20,14 @@ python app.py chat
 
 To refresh the index after changing files, rerun `python app.py ingest`.
 
+## Development roadmap
+
+- [Overall project plan](docs/PROJECT_PLAN.md)
+- [Retrieval evaluation](docs/features/retrieval-evaluation.md)
+- [Multi-hop retrieval](docs/features/multi-hop-retrieval.md)
+- [Conversation memory](docs/features/conversation-memory.md)
+- [AI contribution instructions](AI_INSTRUCTIONS.md)
+
 ## Suggested checks
 
 1. Ask a fact clearly stated in your PDF. Verify the answer and cited page.
